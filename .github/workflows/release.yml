@@ -35,6 +35,11 @@ jobs:
       - name: Typecheck + build da biblioteca
         run: npm run build:lib
 
+      - name: Configurar identidade do git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
       - name: Semantic release (versão + publicação no GitHub Packages)
         id: semantic
         uses: cycjimmy/semantic-release-action@v4
@@ -44,6 +49,7 @@ jobs:
             @semantic-release/changelog@6
             @semantic-release/git@10
             @semantic-release/github@11
+            conventional-changelog-conventionalcommits@7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
