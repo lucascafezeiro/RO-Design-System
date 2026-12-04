@@ -75,21 +75,19 @@ Use mensagens de commit no padrão **Conventional Commits**:
 O site usa `HashRouter` + `base: "./"`, então o **mesmo build** funciona tanto em
 `/latest/` quanto em `/v1.2.0/`, sem precisar buildar por versão.
 
-### Habilitar o GitHub Pages
+### GitHub Pages (habilitado)
 
-O deploy publica na branch `gh-pages`. Para o site ficar acessível:
+O deploy publica na branch `gh-pages`, e o **GitHub Pages** está configurado
+para servi-la (Source: branch `gh-pages`, pasta `/ (root)`). O repositório é
+**público**, então o Pages funciona no plano gratuito.
 
-1. Repositório → **Settings → Pages**.
-2. Em **Source**, selecione **Deploy from a branch** → branch `gh-pages`, pasta
-   `/ (root)`.
-3. URL: `https://<usuario>.github.io/RO-Design-System/` (redireciona para
-   `latest/`).
+- Site: https://lucascafezeiro.github.io/RO-Design-System/ (redireciona para
+  `latest/`)
+- Versões: `.../latest/` e `.../vX.Y.Z/`
 
-> Observação: este repositório é **privado**. No plano gratuito do GitHub, o
-> Pages para repositórios privados não é servido publicamente — é preciso
-> GitHub Pro/Team/Enterprise, ou tornar o repositório público, ou apontar o
-> `gh-pages` para outra hospedagem. O workflow continuará publicando a branch
-> normalmente.
+Para reconfigurar: **Settings → Pages → Source: Deploy from a branch →
+`gh-pages` / root**. Se o repositório voltar a ser privado, o Pages deixa de ser
+servido no plano gratuito.
 
 ## Consumindo a biblioteca
 
