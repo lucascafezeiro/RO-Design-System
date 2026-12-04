@@ -1,3 +1,7 @@
+## <small>1.0.1 (2026-12-04)</small>
+
+* fix(ci): permissões de issues/PR e desativa comentário/label do release ([cd0370f](https://github.com/lucascafezeiro/RO-Design-System/commit/cd0370f))
+
 ## 1.0.0 (2026-12-04)
 
 * fix(ci): adiciona preset conventionalcommits e identidade do git no release ([767aff8](https://github.com/lucascafezeiro/RO-Design-System/commit/767aff8))

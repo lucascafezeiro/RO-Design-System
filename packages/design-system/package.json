@@ -1,6 +1,6 @@
 {
   "name": "@lucascafezeiro/ro-design-system",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "RO Design System — componentes React + PrimeReact com identidade RO.",
   "license": "MIT",
   "type": "module",
