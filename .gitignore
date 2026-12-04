@@ -1,0 +1,26 @@
+# Dependências
+node_modules/
+
+# Builds
+dist/
+apps/docs/dist/
+site/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# SO / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Sem releases locais
+.semantic-release/

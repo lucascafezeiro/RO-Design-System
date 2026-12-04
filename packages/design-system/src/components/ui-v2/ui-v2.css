@@ -1,0 +1,302 @@
+/**
+ * ui-v2 — Overrides de estilos para componentes PrimeReact usados no design-system.
+ *
+ * Motivo: o Tailwind preflight remove bordas/paddings/fundos padrão de inputs e
+ * botões; este CSS reforça uma aparência consistente em toda a aplicação.
+ *
+ * Importe UMA VEZ no entrypoint (main.tsx) ou via `components/ui-v2/index.ts`.
+ */
+
+/* ===================== Inputs (text/textarea) ===================== */
+.cl-input.p-inputtext,
+.cl-textarea.p-inputtextarea {
+  width: 100%;
+  border: 1px solid #d4d4d8; /* zinc-300 */
+  border-radius: 6px;
+  background: #ffffff;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.875rem;
+  color: #18181b; /* zinc-900 */
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: none;
+}
+.cl-input.p-inputtext::placeholder,
+.cl-textarea.p-inputtextarea::placeholder {
+  color: #a1a1aa; /* zinc-400 */
+}
+.cl-input.p-inputtext:hover,
+.cl-textarea.p-inputtextarea:hover {
+  border-color: #a1a1aa;
+}
+.cl-input.p-inputtext:focus,
+.cl-input.p-inputtext:focus-visible,
+.cl-textarea.p-inputtextarea:focus,
+.cl-textarea.p-inputtextarea:focus-visible {
+  outline: none;
+  border-color: #2563eb; /* blue-600 */
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+.cl-input.p-inputtext.p-invalid,
+.cl-textarea.p-inputtextarea.p-invalid {
+  border-color: #dc2626; /* red-600 */
+}
+
+/* ===================== Calendar ===================== */
+.cl-calendar.p-calendar {
+  width: 100%;
+}
+.cl-calendar.p-calendar .p-inputtext {
+  width: 100%;
+  border: 1px solid #d4d4d8;
+  border-right: 0;
+  border-radius: 6px 0 0 6px;
+  background: #ffffff;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.875rem;
+  color: #18181b;
+}
+.cl-calendar.p-calendar .p-button.p-datepicker-trigger {
+  border: 1px solid #d4d4d8;
+  border-left: 0;
+  border-radius: 0 6px 6px 0;
+  background: #f4f4f5; /* zinc-100 */
+  color: #3f3f46;
+  padding: 0 0.65rem;
+}
+.cl-calendar.p-calendar .p-button.p-datepicker-trigger:hover {
+  background: #e4e4e7;
+  color: #18181b;
+}
+.cl-calendar.p-calendar:focus-within .p-inputtext,
+.cl-calendar.p-calendar:focus-within .p-button.p-datepicker-trigger {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ===================== Dropdown ===================== */
+.cl-dropdown.p-dropdown {
+  width: 100%;
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  background: #ffffff;
+  min-height: 38px;
+  box-shadow: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.cl-dropdown.p-dropdown:hover {
+  border-color: #a1a1aa;
+}
+.cl-dropdown.p-dropdown:not(.p-disabled).p-focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+.cl-dropdown.p-dropdown .p-dropdown-label {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.875rem;
+  color: #18181b;
+}
+.cl-dropdown.p-dropdown .p-dropdown-label.p-placeholder {
+  color: #a1a1aa;
+}
+.cl-dropdown.p-dropdown .p-dropdown-trigger {
+  width: 2.25rem;
+  color: #71717a;
+}
+
+/* ===================== AutoComplete ===================== */
+.cl-autocomplete.p-autocomplete {
+  width: 100%;
+}
+.cl-autocomplete.p-autocomplete .p-autocomplete-input {
+  width: 100%;
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  background: #ffffff;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.875rem;
+  color: #18181b;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: none;
+}
+.cl-autocomplete.p-autocomplete .p-autocomplete-input::placeholder {
+  color: #a1a1aa;
+}
+.cl-autocomplete.p-autocomplete .p-autocomplete-input:hover {
+  border-color: #a1a1aa;
+}
+.cl-autocomplete.p-autocomplete .p-autocomplete-input:focus,
+.cl-autocomplete.p-autocomplete .p-autocomplete-input:focus-visible {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+.cl-autocomplete.p-autocomplete .p-autocomplete-input.p-invalid {
+  border-color: #dc2626;
+}
+.cl-autocomplete-panel.p-autocomplete-panel {
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(24, 24, 27, 0.12);
+}
+.cl-autocomplete-panel.p-autocomplete-panel .p-autocomplete-item {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: #18181b;
+}
+.cl-autocomplete-panel.p-autocomplete-panel .p-autocomplete-item:hover,
+.cl-autocomplete-panel.p-autocomplete-panel .p-autocomplete-item.p-highlight {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+/* ===================== Buttons ===================== */
+.cl-button.p-button {
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  gap: 0.4rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease, box-shadow 0.15s ease;
+}
+.cl-button.p-button:focus-visible {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* Primary (default) */
+.cl-button.p-button:not(.p-button-outlined):not(.p-button-text):not(.p-button-secondary):not(.p-button-danger):not(.p-button-success):not(.p-button-warning):not(.p-button-info) {
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  color: #ffffff;
+}
+.cl-button.p-button:not(.p-button-outlined):not(.p-button-text):not(.p-button-secondary):not(.p-button-danger):not(.p-button-success):not(.p-button-warning):not(.p-button-info):hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+/* Secondary */
+.cl-button.p-button.p-button-secondary:not(.p-button-outlined):not(.p-button-text) {
+  background: #52525b;
+  border: 1px solid #52525b;
+  color: #ffffff;
+}
+.cl-button.p-button.p-button-secondary:not(.p-button-outlined):not(.p-button-text):hover {
+  background: #3f3f46;
+  border-color: #3f3f46;
+}
+
+/* Danger */
+.cl-button.p-button.p-button-danger:not(.p-button-outlined):not(.p-button-text) {
+  background: #dc2626;
+  border: 1px solid #dc2626;
+  color: #ffffff;
+}
+.cl-button.p-button.p-button-danger:not(.p-button-outlined):not(.p-button-text):hover {
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+
+/* Outlined (todas variantes) */
+.cl-button.p-button.p-button-outlined {
+  background: transparent;
+  border-width: 1px;
+  border-style: solid;
+}
+.cl-button.p-button.p-button-outlined:not(.p-button-secondary):not(.p-button-danger):not(.p-button-success):not(.p-button-warning):not(.p-button-info) {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+.cl-button.p-button.p-button-outlined:not(.p-button-secondary):not(.p-button-danger):not(.p-button-success):not(.p-button-warning):not(.p-button-info):hover {
+  background: rgba(37, 99, 235, 0.08);
+}
+.cl-button.p-button.p-button-outlined.p-button-secondary {
+  border-color: #d4d4d8;
+  color: #3f3f46;
+}
+.cl-button.p-button.p-button-outlined.p-button-secondary:hover {
+  background: #f4f4f5;
+  border-color: #a1a1aa;
+}
+.cl-button.p-button.p-button-outlined.p-button-danger {
+  border-color: #dc2626;
+  color: #dc2626;
+}
+.cl-button.p-button.p-button-outlined.p-button-danger:hover {
+  background: rgba(220, 38, 38, 0.08);
+}
+
+/* Text */
+.cl-button.p-button.p-button-text {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #2563eb;
+}
+.cl-button.p-button.p-button-text:hover {
+  background: rgba(37, 99, 235, 0.08);
+}
+
+/* Sizes */
+.cl-button.p-button.p-button-sm {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.8rem;
+}
+
+/* Icon-only */
+.cl-button.p-button.p-button-icon-only {
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+}
+.cl-button.p-button.p-button-icon-only.p-button-sm {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Disabled */
+.cl-button.p-button:disabled,
+.cl-button.p-button.p-disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===================== DataTable ===================== */
+.cl-datatable.p-datatable .p-datatable-thead > tr > th {
+  background: #f8fafc;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: 600;
+  font-size: 0.8rem;
+  padding: 0.65rem 0.75rem;
+}
+.cl-datatable.p-datatable .p-datatable-tbody > tr > td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+.cl-datatable.p-datatable .p-datatable-tbody > tr:hover > td {
+  background: #f8fafc;
+}
+.cl-datatable.p-datatable .p-paginator {
+  background: transparent;
+  border: 0;
+  padding: 0.5rem 0;
+}
+
+/* ===================== Dialog ===================== */
+.cl-dialog.p-dialog {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+}
+.cl-dialog.p-dialog .p-dialog-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+.cl-dialog.p-dialog .p-dialog-content {
+  padding: 1.25rem;
+}
+.cl-dialog.p-dialog .p-dialog-footer {
+  padding: 0.85rem 1.25rem;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+}

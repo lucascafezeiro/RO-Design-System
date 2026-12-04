@@ -1,0 +1,29 @@
+{
+  "name": "ro-design-system-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "RO Design System — biblioteca de componentes e site de documentação.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @ro/docs",
+    "build": "npm run build:lib && npm run build:docs",
+    "build:lib": "npm run build -w @lucascafezeiro/ro-design-system",
+    "build:docs": "npm run build -w @ro/docs",
+    "typecheck": "npm run typecheck -w @lucascafezeiro/ro-design-system && npm run typecheck -w @ro/docs",
+    "preview:docs": "npm run preview -w @ro/docs",
+    "release": "semantic-release"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/commit-analyzer": "^13.0.0",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/github": "^11.0.0",
+    "@semantic-release/npm": "^12.0.1",
+    "@semantic-release/release-notes-generator": "^14.0.1",
+    "semantic-release": "^24.2.0"
+  }
+}
